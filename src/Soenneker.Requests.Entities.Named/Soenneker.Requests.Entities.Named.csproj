@@ -46,7 +46,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <PackageReference Include="Soenneker.Constants.Data" Version="11.0.676" />
-      <PackageReference Include="Soenneker.Requests.Entity" Version="11.0.342" />
+      <PackageReference Include="Soenneker.Constants.Data" Version="11.0.677" />
+      <PackageReference Include="Soenneker.Requests.Entity" Version="11.0.344" />
     </ItemGroup>
 </Project>
